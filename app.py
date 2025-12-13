@@ -18,12 +18,65 @@ st.title("📊 Gestor de Proyectos")
 # Archivo para guardar los datos
 DATA_FILE = "projects.json"
 
+def migrate_legacy_data(data):
+    """Migra datos de tasks.json al formato de proyectos si existe"""
+    legacy_file = "tasks.json"
+    if os.path.exists(legacy_file):
+        try:
+            with open(legacy_file, 'r', encoding='utf-8') as f:
+                legacy_tasks = json.load(f)
+            
+            if legacy_tasks:
+                # Buscar o crear proyecto General
+                projects = data.get("projects", [])
+                general_project = next((p for p in projects if p["name"] == "General"), None)
+                
+                if not general_project:
+                    general_project = {
+                        "id": len(projects) + 1,
+                        "name": "General",
+                        "tasks": [],
+                        "created_at": datetime.now().isoformat()
+                    }
+                    projects.append(general_project)
+                
+                # Convertir y añadir tareas
+                for task in legacy_tasks:
+                    new_task = {
+                        "id": len(general_project["tasks"]) + 1,
+                        "text": task.get("text", ""),
+                        "completed": task.get("completed", False),
+                        "due_date": None,
+                        "priority": "Media",
+                        "created_at": datetime.now().isoformat()
+                    }
+                    general_project["tasks"].append(new_task)
+                
+                data["projects"] = projects
+                save_data(data)
+                
+                # Renombrar archivo legacy para evitar duplicados
+                os.rename(legacy_file, f"{legacy_file}.bak")
+                return True
+        except Exception as e:
+            st.error(f"Error migrando datos antiguos: {e}")
+    return False
+
 def load_data():
     """Carga los datos desde el archivo JSON"""
+    data = {"projects": []}
     if os.path.exists(DATA_FILE):
         with open(DATA_FILE, 'r', encoding='utf-8') as f:
-            return json.load(f)
-    return {"projects": []}
+            try:
+                data = json.load(f)
+            except json.JSONDecodeError:
+                pass
+    
+    # Intentar migración
+    if migrate_legacy_data(data):
+        st.success("✅ Se han importado tareas antiguas al proyecto 'General'")
+        
+    return data
 
 def save_data(data):
     """Guarda los datos en el archivo JSON"""

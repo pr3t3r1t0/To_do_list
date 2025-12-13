@@ -1,0 +1,210 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "General",
+      "tasks": [
+        {
+          "id": 1,
+          "text": "Configurar las API y confirmar que se consuman las peticiones ",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:12:04.222250"
+        }
+      ],
+      "created_at": "2025-12-13T17:12:04.222180"
+    },
+    {
+      "id": 2,
+      "name": "Proyecto MLflow",
+      "tasks": [
+        {
+          "id": 1,
+          "text": "[Etapa 1] Configurar cuentas en APIs (Meteoblue, OpenWeatherMap, etc.) y obtener claves",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500490"
+        },
+        {
+          "id": 2,
+          "text": "[Etapa 1] Desarrollar scripts para extraer datos en tiempo real y/o históricos",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500512"
+        },
+        {
+          "id": 3,
+          "text": "[Etapa 1] Almacenar datos en una base de datos (ej: PostgreSQL, MongoDB)",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500529"
+        },
+        {
+          "id": 4,
+          "text": "[Etapa 2] Explorar datos, manejar valores nulos, outliers",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500548"
+        },
+        {
+          "id": 5,
+          "text": "[Etapa 2] Unificar formatos de fecha, unidades",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500560"
+        },
+        {
+          "id": 6,
+          "text": "[Etapa 2] Crear un DataFrame procesado para análisis",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500574"
+        },
+        {
+          "id": 7,
+          "text": "[Etapa 3] Visualizar series temporales, correlaciones",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500592"
+        },
+        {
+          "id": 8,
+          "text": "[Etapa 3] Crear features (ej: hora del día, estacionalidad)",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500604"
+        },
+        {
+          "id": 9,
+          "text": "[Etapa 4] Dividir datos en train/test",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500620"
+        },
+        {
+          "id": 10,
+          "text": "[Etapa 4] Probar modelos (ej: Random Forest, LSTM)",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500633"
+        },
+        {
+          "id": 11,
+          "text": "[Etapa 4] Evaluar métricas (RMSE, MAE)",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500681"
+        },
+        {
+          "id": 12,
+          "text": "[Etapa 5] Configurar MLflow Tracking Server",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500701"
+        },
+        {
+          "id": 13,
+          "text": "[Etapa 5] Integrar código de entrenamiento con MLflow (log de métricas, parámetros, modelo)",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500732"
+        },
+        {
+          "id": 14,
+          "text": "[Etapa 5] Registrar modelo en Model Registry",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500746"
+        },
+        {
+          "id": 15,
+          "text": "[Etapa 6] Desarrollar endpoints (ej: /predict, /health)",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500761"
+        },
+        {
+          "id": 16,
+          "text": "[Etapa 6] Integrar modelo de MLflow con FastAPI",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500772"
+        },
+        {
+          "id": 17,
+          "text": "[Etapa 6] Añadir validación de inputs, manejo de errores",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500784"
+        },
+        {
+          "id": 18,
+          "text": "[Etapa 7] Crear gráficos (mapas, series temporales)",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500800"
+        },
+        {
+          "id": 19,
+          "text": "[Etapa 7] Conectar API para mostrar predicciones",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500812"
+        },
+        {
+          "id": 20,
+          "text": "[Etapa 7] Añadir filtros, interactividad",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500824"
+        },
+        {
+          "id": 21,
+          "text": "[Etapa 8] Dockerizar API y Streamlit",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500839"
+        },
+        {
+          "id": 22,
+          "text": "[Etapa 8] Desplegar en servidor (ej: AWS, Heroku)",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500851"
+        },
+        {
+          "id": 23,
+          "text": "[Etapa 8] Probar integración, monitorear",
+          "completed": false,
+          "due_date": null,
+          "priority": "Media",
+          "created_at": "2025-12-13T17:22:27.500863"
+        }
+      ],
+      "created_at": "2025-12-13T17:22:27.500416"
+    }
+  ]
+}
