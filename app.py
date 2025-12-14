@@ -94,7 +94,7 @@ def add_project(projects, project_name):
         }
         projects.append(new_project)
         save_data({"projects": projects})
-        st.experimental_rerun()
+        st.rerun()
 
 def add_task(projects, project_id, task_text, due_date, priority):
     """Añade una nueva tarea a un proyecto"""
@@ -111,7 +111,7 @@ def add_task(projects, project_id, task_text, due_date, priority):
             project["tasks"].append(new_task)
             break
     save_data({"projects": projects})
-    st.experimental_rerun()
+    st.rerun()
 
 def toggle_task(projects, project_id, task_id):
     """Cambia el estado de una tarea (completada/no completada)"""
